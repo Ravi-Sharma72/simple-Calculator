@@ -1,0 +1,93 @@
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    color: #0c7fe4;
+}
+
+
+.main-container{
+    width: 600px;
+    height: auto;
+    margin: auto;
+    margin-top: 50px;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.2);
+    background-image: url(https://motionbgs.com/media/105/abstract-clouds.960x540.mp4);
+   
+    background-size: cover;
+    animation: borderGradient 3s linear infinite;
+}
+
+#js-display{
+    width: 570px;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+   background:gray;
+    color:white;
+}
+
+
+.key{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    padding: 10px;
+}
+
+button{
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    box-shadow: 10px 10px 2px rgba(10, 207, 233, 0.2);
+}
+
+button:hover{
+    background-color: #13e41de0;
+}
+
+button:active{
+    background-color: #0c7fe4;
+    opacity: 100%;
+}
+
+@keyframes borderGradient {
+    0% {
+        border-color: #ff0000;
+        box-shadow: 0 0 20px #ff0000, 2px 2px 12px rgba(0,0,0,0.2);
+    }
+    25% {
+        border-color: #00ff00;
+        box-shadow: 0 0 20px #00ff00, 2px 2px 12px rgba(0,0,0,0.2);
+    }
+    50% {
+        border-color: #0000ff;
+        box-shadow: 0 0 20px #0000ff, 2px 2px 12px rgba(0,0,0,0.2);
+    }
+    75% {
+        border-color: #ffff00;
+        box-shadow: 0 0 20px #ffff00, 2px 2px 12px rgba(0,0,0,0.2);
+    }
+    100% {
+        border-color: #ff0000;
+        box-shadow: 0 0 20px #ff0000, 2px 2px 12px rgba(0,0,0,0.2);
+    }
+}
+
+.main-container{
+    animation: borderGradient 3s linear infinite;
+}
